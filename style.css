@@ -1,0 +1,683 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ========================== 
+   BARRA DE NAVEGAÇÃO FIXA MODERNA
+   ========================== */
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: linear-gradient(90deg, #25253b, #1e1e2f);
+  padding: 15px 0;
+  z-index: 1000;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  user-select: none;
+}
+
+#navbar-menu {
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* separa os grupos */
+  list-style: none;
+  margin: 0 auto;
+  padding: 0 40px;
+  max-width: 1200px;
+}
+
+/* Estilo padrão dos links */
+.navbar a {
+  position: relative;
+  text-decoration: none;
+  color: #fff;
+  font-weight: 600;
+  padding: 6px 0;
+  transition: color 0.3s ease;
+  outline-offset: 3px;
+}
+
+/* Underline animado */
+.navbar a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0;
+  height: 3px;
+  background-color: #ffcc00;
+  border-radius: 2px;
+  transition: width 0.3s ease;
+}
+
+.navbar a:hover,
+.navbar a:focus-visible {
+  color: #ffcc00;
+}
+
+.navbar a:hover::after,
+.navbar a:focus-visible::after {
+  width: 100%;
+}
+
+/* Agrupamento: os primeiros links do menu */
+#navbar-menu li:not(.auth) {
+  margin-right: 25px;
+}
+
+/* Estilo para Login/Cadastro */
+.auth {
+  margin-left: auto;
+  display: flex;
+  gap: 25px;
+}
+
+.auth a {
+  background-color: #ffcc00;
+  color: #1e1e2f;
+  padding: 8px 18px;
+  border-radius: 25px;
+  font-weight: 700;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  box-shadow: 0 2px 8px rgba(255, 204, 0, 0.4);
+}
+
+.auth a:hover,
+.auth a:focus-visible {
+  background-color: #e6b800;
+  color: #fff;
+  box-shadow: 0 4px 12px rgba(230, 184, 0, 0.7);
+  outline: none;
+}
+
+/* Empurra o conteúdo para baixo da barra */
+body {
+  padding-top: 70px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+/* ==========================
+   CABEÇALHO E RODAPÉ
+   ========================== */
+header {
+  background-color: #2c3e50;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+footer {
+  background-color: #2c3e50;
+  color: #ddd;
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+  border-top: 2px solid #1a252f;
+}
+
+footer a {
+  color: #ffcc00;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+
+/* ==========================
+   SEÇÕES GERAIS
+   ========================== */
+section {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  border-bottom: 1px solid #ccc;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+section h2 {
+  font-size: 2em;
+  text-align: center;
+  margin-bottom: 20px;
+  color: #2e7d32;
+}
+
+h3 {
+  font-size: 1.5em;
+  margin: 30px 0 15px;
+  color: #555;
+}
+
+/* ==========================
+   PARÁGRAFOS COM QUADROS (SEM EMOJIS)
+   ========================== */
+p {
+  background-color: rgba(0, 0, 0, 0.08);
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+  line-height: 1.6;
+  font-size: 1.05em;
+  position: relative;
+}
+
+/* Remove qualquer emoji */
+p::before {
+  content: "";
+}
+
+
+/* ==========================
+   CURIOSIDADES
+   ========================== */
+.autor-curiosidades {
+  background-color: #f0f4f0;
+  border-left: 6px solid #2e7d32;
+  padding: 15px 20px;
+  margin: 25px 0;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.autor-curiosidades p {
+  margin-top: 0;
+  margin-bottom: 12px;
+  color: #2e7d32;
+  font-size: 1.2rem;
+}
+
+.autor-curiosidades ul {
+  list-style: disc inside;
+  padding-left: 10px;
+  margin: 0;
+}
+
+.autor-curiosidades ul li {
+  margin-bottom: 12px; /* Espaço maior entre os pontos */
+  line-height: 1.6;
+  color: #333;
+}
+
+/* ==========================
+   CONTATO
+   ========================== */
+.contato-box {
+  background-color: #f0f4f0;
+  border-left: 6px solid #2e7d32;
+  padding: 20px;
+  margin: 20px 0;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.contato-box p {
+  font-size: 16px;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.contato-box ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.contato-box li {
+  margin: 10px 0;
+  font-size: 16px;
+}
+
+.contato-link {
+  color: #2e7d32;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.contato-link:hover {
+  text-decoration: underline;
+}
+
+/* AUTORES */
+.autor-box {
+  background-color: #f0f4f0;
+  border-left: 6px solid #2e7d32;
+  padding: 15px;
+  margin: 20px 0;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease;
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+.autor-box:hover {
+  transform: scale(1.01);
+}
+
+.autor-box img.autor-foto {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 6px;
+  flex-shrink: 0;
+}
+
+.autor-box p {
+  margin: 0;
+  color: #333;
+  line-height: 1.6;
+  font-size: 18px;
+}
+
+
+/* ==========================
+   OBRAS - ESTILO MODERNO
+   ========================== */
+.obra-box {
+  background: linear-gradient(135deg, #f0f4f0, #ffffff);
+  border-left: 6px solid #2e7d32;
+  padding: 20px;
+  margin: 20px 0;
+  border-radius: 12px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.obra-box:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Título do livro */
+.obra-box h3 {
+  margin-bottom: 10px;
+  font-size: 1.3rem;
+  font-weight: bold;
+}
+
+.obra-box h3 a {
+  color: #2e7d32;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.obra-box h3 a:hover {
+  color: #1b5e20;
+  text-decoration: underline;
+}
+
+/* Sinopse */
+.obra-box .sinopse {
+  color: #444;
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-top: 8px;
+  background: rgba(46, 125, 50, 0.05);
+  padding: 10px;
+  border-radius: 6px;
+  border-left: 4px solid rgba(46, 125, 50, 0.3);
+}
+
+/* Ajustes para dispositivos menores */
+@media (max-width: 768px) {
+  .obra-box {
+    padding: 15px;
+  }
+
+  .obra-box h3 {
+    font-size: 1.1rem;
+  }
+
+  .obra-box .sinopse {
+    font-size: 0.95rem;
+  }
+}
+
+/* Seção de gênero */
+.genero {
+  margin-bottom: 40px;
+}
+
+.genero h2 {
+  font-size: 24px;
+  color: #4A90E2;
+  margin-bottom: 15px;
+  border-left: 5px solid #4A90E2;
+  padding-left: 10px;
+}
+
+/* Livros em caixas */
+.livros {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.livro {
+  background-color: white;
+  padding: 15px 20px;
+  border: 2px solid #4A90E2;
+  border-radius: 8px;
+  text-decoration: none;
+  color: #333;
+  transition: all 0.3s ease;
+  box-shadow: 2px 2px 8px rgba(0,0,0,0.05);
+  font-weight: bold;
+  flex: 1 1 200px;
+  text-align: center;
+}
+
+/* Efeitos ao passar e clicar */
+.livro:hover {
+  background-color: #4A90E2;
+  color: white;
+  transform: scale(1.05);
+}
+
+.livro:active {
+  transform: scale(0.95);
+  background-color: #357ABD;
+} 
+/* Estilo da seção de recomendações */
+.recomendacoes {
+  max-width: 1000px;
+  margin: 60px auto;
+  padding: 20px;
+  background-color: #fffdfa;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  animation: fadeIn 0.8s ease-in;
+}
+
+/* Título da seção */
+.recomendacoes h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #2e3a59;
+  border-left: 6px solid #f4b400;
+  padding-left: 12px;
+}
+
+/* Parágrafo de introdução */
+.recomendacoes p.intro {
+  font-size: 1.1rem;
+  margin-bottom: 25px;
+  color: #555;
+}
+
+/* Lista de recomendações */
+.recomendacoes ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Estilo individual de cada obra */
+.recomendacoes li {
+  background-color: #fff;
+  border-left: 4px solid #8cbf3f;
+  margin-bottom: 15px;
+  padding: 15px 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease;
+}
+
+.recomendacoes li:hover {
+  transform: translateY(-4px);
+  background-color: #f9f9f9;
+}
+
+.recomendacoes li strong {
+  display: block;
+  font-size: 1.1rem;
+  color: #1d3557;
+  margin-bottom: 5px;
+}
+
+/*LOGO DO SITE*/
+.logo-site {
+  text-align: center;
+  margin: 30px 0;
+  padding: 10px;
+  background-color: #f7f7f7; /* fundo leve */
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.logo-site img {
+  max-height: 200px;
+  max-width: 100%;
+  height: auto;
+  transition: transform 0.3s ease;
+}
+
+/* Animação suave ao passar o mouse */
+.logo-site img:hover {
+  transform: scale(1.05);
+}
+
+/* ==========================
+   RESPONSIVIDADE
+   ========================== */
+@media (max-width: 768px) {
+  body {
+    margin: 0;
+    padding: 0;
+    font-size: 16px;
+    line-height: 1.4;
+  }
+
+  header {
+    text-align: center;
+    padding: 10px;
+  }
+
+  header h1 {
+    font-size: 1.6em;
+    padding: 10px 0;
+  }
+
+  .navbar ul {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    background-color: #f5f5f5;
+  }
+
+  .navbar li {
+    width: 100%;
+  }
+
+  .navbar a {
+    display: block;
+    width: 100%;
+    padding: 12px 0;
+    text-align: center;
+    text-decoration: none;
+    color: #333;
+    border-bottom: 1px solid #ddd;
+  }
+
+  .navbar a:hover {
+    background-color: #eaeaea;
+  }
+
+  section {
+    padding: 15px;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  section h2 {
+    font-size: 1.4em;
+    margin-bottom: 15px;
+    text-align: center;
+  }
+
+  h3 {
+    font-size: 1.2em;
+    margin-bottom: 10px;
+  }
+
+  p {
+    font-size: 1em;
+    padding: 0 10px 10px 10px;
+    text-align: justify;
+  }
+
+  .contato-box {
+    padding: 15px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    margin: 10px auto;
+  }
+
+  .contato-box ul {
+    padding-left: 15px;
+  }
+
+  .contato-box li {
+    font-size: 1em;
+    margin-bottom: 10px;
+  }
+
+  /* Logo responsiva, se estiver usando */
+  .logo-site img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  /* Formulário, se tiver */
+  .form-contato input,
+  .form-contato textarea {
+    width: 100%;
+    box-sizing: border-box;
+    font-size: 1em;
+  }
+
+  .form-contato button {
+    width: 100%;
+    font-size: 1em;
+  }
+}
+
+
+/* LINK EMAIL CLICAVEL*/
+
+.email-link {
+  color: #0066cc;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.email-link:hover {
+  text-decoration: underline;
+  color: #004b99;
+}
+
+/* Menu hamburguer - escondido em telas grandes */
+.menu-toggle {
+  display: none;
+  font-size: 30px;
+  color: white;
+  cursor: pointer;
+  padding: 0 20px;
+  position: absolute;
+  right: 10px;
+  top: 20px;
+  z-index: 1100;
+}
+
+/* Menu reestruturado para mobile */
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  .navbar {
+    position: relative;
+    padding: 15px;
+  }
+
+  .navbar ul {
+    display: none;
+    flex-direction: column;
+    background-color: #1e1e2f;
+    width: 100%;
+    position: absolute;
+    top: 60px;
+    left: 0;
+  }
+
+  .navbar ul.ativo {
+    display: flex;
+  }
+
+  .navbar li {
+    text-align: center;
+  }
+
+  .navbar a {
+    padding: 15px;
+    border-bottom: 1px solid #333;
+    color: #f80b0b;
+    display: block;
+  }
+
+  .navbar a:hover {
+    background-color: #2e2e3e;
+  }
+}
+
+
+/*INCIAL*/
+
+.destaque-semana {
+  background-color: #f9f1d1; /* amarelo claro */
+  border-left: 6px solid #f9a825;
+  padding: 20px;
+  margin: 30px 0;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.destaque-semana h2 {
+  color: #f9a825;
+  margin-bottom: 15px;
+}
+
+.livro-destaque h3 a {
+  color: #4A90E2;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+.livro-destaque h3 a:hover {
+  color: #357ABD;
+  text-decoration: underline;
+}
+
+.livro-destaque p em {
+  color: #555;
+  font-style: italic;
+  margin-top: 8px;
+  display: block;
+}

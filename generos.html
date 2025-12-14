@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Gêneros</title>
+  <!-- Link para o arquivo de estilo CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Início do cabeçalho da página -->
+  <header>
+    <h1>Crônicas de Papel</h1>
+
+    <!-- Menu de navegação principal -->
+    <nav class="navbar">
+      <div class="menu-toggle" id="menu-toggle">&#9776;</div>
+      <ul id="navbar-menu">
+        <li><a href="index.html">Página Inicial</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="autores.html">Autores</a></li>
+        <li><a href="obras.html">Obras</a></li>
+        <li><a href="generos.html">Gêneros</a></li>
+        <li><a href="recomendacoes.html">Recomendações</a></li>
+        <li><a href="curiosidades.html">Curiosidades</a></li>
+        <li><a href="contato.html">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Conteúdo principal -->
+  <section class="generos-container">
+    <h2>Gêneros Literários</h2>
+
+    <p>Os 20 livros selecionados nesta curadoria representam uma rica diversidade de gêneros literários brasileiros. Abaixo, você encontra os principais gêneros presentes nas obras escolhidas, com exemplos para melhor compreensão:</p>
+
+    <!-- Romance -->
+    <section class="genero">
+      <h3>Romance</h3>
+      <p class="sinopse-genero">
+        O romance é um gênero narrativo que apresenta histórias mais longas, com foco no desenvolvimento de personagens, enredos e conflitos sociais, psicológicos ou históricos.
+      </p>
+      <div class="livros">
+        <a href="livros/Dom Casmurro.pdf" class="livro">Dom Casmurro</a>
+        <a href="livros/O-Quinze-Rachel-de-Queiroz.pdf" class="livro">O Quinze</a>
+        <a href="livros/vidas-secas-graciliano-ramos.pdf" class="livro">Vidas Secas</a>
+        <a href="livros/capitaes-da-areia.pdf" class="livro">Capitães da Areia</a>
+        <a href="livros/Clarice Lispector - A Hora da Estrela.pdf" class="livro">A Hora da Estrela</a>
+        <a href="livros/O Guarani.pdf" class="livro">O Guarani</a>
+        <a href="livros/Triste Fim de Policarpo Quaresma.pdf" class="livro">Triste Fim de Policarpo Quaresma</a>
+        <a href="livros/memoriasBras.pdf" class="livro">Memórias Póstumas de Brás Cubas</a>
+        <a href="livros/Lavoura Arcaica - Raduan Nassar.pdf" class="livro">Lavoura Arcaica</a>
+        <a href="livros/A Mão e a Luva.pdf" class="livro">A Mão e a Luva</a>
+        <a href="livros/Ponciá Vicêncio.pdf" class="livro">Ponciá Vicêncio</a>
+        <a href="livros/paulo coelho - o alquimista.pdf" class="livro">O Alquimista</a>
+      </div>
+    </section>
+
+    <!-- Poesia -->
+    <section class="genero">
+      <h3>Poesia</h3>
+      <p class="sinopse-genero">
+        A poesia é marcada pela linguagem estética e subjetiva. Explora sentimentos, imagens e sonoridade, muitas vezes em forma de versos e estrofes.
+      </p>
+      <div class="livros">
+        <a href="livros/alguma-poesia-carlos-drummond-de-andrade.pdf" class="livro">Alguma Poesia</a>
+        <a href="livros/MORTE-E-VIDA-SEVERINA.pdf" class="livro">Morte e Vida Severina</a>
+        <a href="livros/Luis de Camoens Os Lusiadas (en portugués).pdf" class="livro">Os Lusíadas</a>
+      </div>
+    </section>
+
+    <!-- Infantojuvenil -->
+    <section class="genero">
+      <h3>Infantojuvenil</h3>
+      <p class="sinopse-genero">
+        Obras infantojuvenis são direcionadas ao público jovem, utilizando linguagem acessível, imaginação e valores educativos para despertar o gosto pela leitura.
+      </p>
+      <div class="livros">
+        <a href="livros/Reinações-de-Narizinho-Monteiro-Lobato.pdf" class="livro">Reinações de Narizinho</a>
+      </div>
+    </section>
+
+    <!-- Ensaio -->
+    <section class="genero">
+      <h3>Ensaio</h3>
+      <p class="sinopse-genero">
+        O ensaio é um gênero textual reflexivo e argumentativo, no qual o autor expõe ideias, críticas ou análises sobre temas variados, geralmente de forma subjetiva e autoral.
+      </p>
+      <div class="livros">
+        <a href="livros/Ensaios – Ferreira Gullar.pdf" class="livro">Ensaios</a>
+        <a href="livros/Crônicas para Jovens_ de Escrita e Vida - Clarice Lispector.pdf" class="livro">Crônicas para Jovens</a>
+      </div>
+    </section>
+
+    <!-- Crônica -->
+    <section class="genero">
+      <h3>Crônica</h3>
+      <p class="sinopse-genero">
+        A crônica é um gênero curto e leve, que comenta situações do cotidiano com humor, crítica ou reflexão, geralmente publicada em jornais e revistas.
+      </p>
+      <div class="livros">
+        <a href="livros/lygiafagundestelles - As Meninas.pdf" class="livro">As Meninas</a>
+        <a href="livros/Comédias da Vida Privada.pdf" class="livro">Comédias da Vida Privada</a>
+      </div>
+    </section>
+  </section>
+
+  <!-- Rodapé -->
+  <footer>
+    <p>&copy; 2025 - Literatura Brasileira</p>
+  </footer>
+
+  <!-- Script para o menu responsivo -->
+  <script>
+    const toggle = document.getElementById('menu-toggle');
+    const menu = document.getElementById('navbar-menu');
+
+    toggle.addEventListener('click', () => {
+      menu.classList.toggle('active');
+    });
+  </script>
+
+</body>
+</html>

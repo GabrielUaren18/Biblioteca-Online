@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Autores</title>
+  <link rel="stylesheet" href="style.css"> <!-- Altere se seu CSS estiver em uma pasta, ex: css/style.css -->
+</head>
+<body>
+
+    <header>
+  <h1>Crônicas de Papel</h1>
+  <nav class="navbar">
+  <div class="menu-toggle" id="menu-toggle">&#9776;</div> <!-- AQUI -->
+  <ul id="navbar-menu">
+    <li><a href="index.html">Página Inicial</a></li>
+    <li><a href="sobre.html">Sobre</a></li>
+    <li><a href="autores.html">Autores</a></li>
+    <li><a href="obras.html">Obras</a></li>
+    <li><a href="generos.html">Gêneros</a></li>
+    <li><a href="recomendacoes.html">Recomendações</a></li>
+    <li><a href="curiosidades.html">Curiosidades</a></li>
+    <li><a href="contato.html">Contato</a></li>
+  </ul>
+</nav>
+
+</header>
+
+
+
+<section>
+  <h2>Sobre o Site</h2>
+  <p>Olá! 👋 Meu nome é Gabriel Uaren, sou desenvolvedor de sistemas e este é o meu primeiro site de grande porte — um marco importante na minha trajetória profissional.</p>
+  <p>Desde cedo, sempre fui fascinado por tecnologia e criação digital. Hoje, transformo ideias em experiências reais na web, com foco em funcionalidade, estética e propósito. Cada linha de código aqui foi escrita com dedicação e aprendizado.</p>
+  <p>Este site foi desenvolvido com um objetivo especial: realizar uma curadoria de livros nacionais, destacando obras que merecem ser conhecidas e valorizadas. O projeto foi solicitado pelo professor Johnny Rocha, como parte da disciplina de Desenvolvimento Web. Mais do que um trabalho acadêmico, este espaço é uma celebração da literatura brasileira e da minha evolução como desenvolvedor.</p>
+
+  <h3>🧠 Intuito do Site</h3>
+  <p>Este site foi criado com carinho para ser uma plataforma acessível e inspiradora, onde você pode explorar livros nacionais selecionados com cuidado. A curadoria busca valorizar autores brasileiros e facilitar o acesso a obras que merecem destaque.</p>
+  <p>Fique à vontade para explorar, experimentar e mergulhar nesse universo literário.<br>Espero que a experiência seja leve, intuitiva e enriquecedora. Seja bem-vindo!</p>
+</section>
+
+
+
+<script>
+  /*SÓ FUNCIONA NO CELULAR BARRA*/
+  const toggle = document.getElementById('menu-toggle');
+  const menu = document.getElementById('navbar-menu');
+
+  toggle.addEventListener('click', () => {
+    menu.classList.toggle('ativo');
+  });
+</script>
+
+
+</body>
+</html>

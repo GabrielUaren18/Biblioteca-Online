@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Curadoria de Livros Nacionais</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <!-- Cabeçalho e menu -->
+<header>
+  <h1>Crônicas de Papel</h1>
+  <nav class="navbar">
+    <div class="menu-toggle" id="menu-toggle">&#9776;</div>
+    <ul id="navbar-menu">
+      <li><a href="index.html">Página Inicial</a></li>
+      <li><a href="sobre.html">Sobre</a></li>
+      <li><a href="autores.html">Autores</a></li>
+      <li><a href="obras.html">Obras</a></li>
+      <li><a href="generos.html">Gêneros</a></li>
+      <li><a href="recomendacoes.html">Recomendações</a></li>
+      <li><a href="curiosidades.html">Curiosidades</a></li>
+      <li><a href="contato.html">Contato</a></li>
+
+      <!-- Login e Cadastro com classe para alinhar à direita -->
+      <li class="auth"><a href="tela-login.html">Login</a></li>
+      <li class="auth"><a href="cadastro.html">Cadastro</a></li>
+    </ul>
+  </nav>
+</header>
+
+  <!-- Conteúdo da página -->
+  <section class="conteudo-inicial">
+
+    <!-- Logo do site -->
+    <div class="logo-site">
+      <img src="Blue Green Yellow Orange Riso Office Supplies LinkedIn Banner.png" alt="Logo do site" height="80">
+    </div>
+
+    <!-- Título principal -->
+    <h1>Curadoria de Livros Nacionais</h1>
+    <p class="subtitulo">
+      Uma seleção de obras brasileiras em domínio público para todos os leitores.
+    </p>
+
+    <!-- Sobre o projeto -->
+    <div class="apresentacao">
+      <h2>Bem-vindo ao nosso projeto!</h2>
+      <p>
+        Este site é fruto de um trabalho acadêmico desenvolvido por <strong>Gabriel Uaren</strong>, aluno do <strong>Instituto Federal do Ceará – Campus Boa Viagem</strong>.
+        Aqui você encontrará uma curadoria de livros nacionais em domínio público, organizados por autor, gênero e recomendação.
+      </p>
+      <p>
+        Nosso objetivo é facilitar o acesso a obras importantes da literatura brasileira, promovendo a leitura e a valorização cultural.
+      </p>
+    </div>
+
+    <!-- Destaque da Semana -->
+    <section class="destaque-semana">
+      <h2>Destaque da Semana</h2>
+      <div class="livro-destaque">
+        <h3>
+          <a href="livros/Dom Casmurro.pdf" target="_blank" rel="noopener noreferrer">
+            Dom Casmurro - Machado de Assis
+          </a>
+        </h3>
+        <p><em>Um dos maiores clássicos da literatura brasileira, explorando a memória e a dúvida.</em></p>
+      </div>
+    </section>
+
+    <!-- Blocos de destaque -->
+    <div class="blocos-destaque">
+      <div class="bloco">
+        <h3><a href="autores.html">📖 Autores</a></h3>
+        <p>Conheça os principais nomes da literatura nacional.</p>
+      </div>
+      <div class="bloco">
+        <h3><a href="obras.html">📚 Obras</a></h3>
+        <p>Acesse livros clássicos disponíveis em PDF.</p>
+      </div>
+      <div class="bloco">
+        <h3><a href="generos.html">🔍 Gêneros</a></h3>
+        <p>Encontre livros organizados por estilo literário.</p>
+      </div>
+      <div class="bloco">
+        <h3><a href="recomendacoes.html">⭐ Recomendações</a></h3>
+        <p>Destaques e sugestões selecionadas especialmente.</p>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- Rodapé -->
+  <footer>
+    <p>&copy; 2025 Curadoria de Livros Nacionais — Criado por Gabriel Uaren | IFCE - Campus Boa Viagem</p>
+    <p>Todos os livros disponibilizados são de domínio público.</p>
+  </footer>
+
+  <script>
+    /*SÓ FUNCIONA NO CELULAR BARRA*/
+    const toggle = document.getElementById('menu-toggle');
+    const menu = document.getElementById('navbar-menu');
+
+    toggle.addEventListener('click', () => {
+      menu.classList.toggle('ativo');
+    });
+  </script>
+
+</body>
+</html>

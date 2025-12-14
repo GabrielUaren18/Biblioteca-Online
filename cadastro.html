@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Cadastro</title>
+  <link rel="stylesheet" href="cadastro.css" />
+</head>
+<body>
+  <div class="page">
+    <form method="POST" class="formLogin" id="formCadastro">
+      <h1>Cadastro</h1>
+      <p>Preencha os campos abaixo para criar sua conta.</p>
+
+      <label for="nome">Nome completo</label>
+      <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required />
+
+      <label for="email">E-mail</label>
+      <input type="email" id="email" name="email" placeholder="Digite seu e-mail" required />
+
+      <label for="senha">Senha</label>
+      <input type="password" id="senha" name="senha" placeholder="Crie uma senha" required />
+
+      <label for="confirmarSenha">Confirmar senha</label>
+      <input type="password" id="confirmarSenha" name="confirmarSenha" placeholder="Confirme sua senha" required />
+
+      <a href="login.html">Já tem uma conta? Faça login</a>
+      <input type="submit" value="Cadastrar" class="btn" />
+    </form>
+  </div>
+
+  
+  <script>
+    document.getElementById('formCadastro').addEventListener('submit', function(event) {
+      event.preventDefault();
+      const senha = document.getElementById('senha').value;
+      const confirmarSenha = document.getElementById('confirmarSenha').value;
+
+      if (senha !== confirmarSenha) {
+        alert("As senhas não coincidem.");
+        return;
+      }
+
+      alert("Cadastro realizado com sucesso!");
+      window.location.href = "index.html";
+    });
+  </script>
+</body>
+</html>
